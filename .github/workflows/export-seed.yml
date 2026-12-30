@@ -207,6 +207,7 @@ jobs:
           retention-days: 30
 
       - name: Trigger hub update
+        if: ${{ secrets.HUB_DISPATCH_TOKEN != '' }}
         uses: actions/github-script@v7
         with:
           github-token: ${{ secrets.HUB_DISPATCH_TOKEN }}
