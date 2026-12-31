@@ -27,7 +27,7 @@
 #
 # LLM keys: embabel-agent-anthropic-autoconfigure fails startup if ANTHROPIC_API_KEY is unset, even when
 # you only use OpenAI + local ONNX embeddings for ingestion. If unset, this script exports a placeholder
-# (same pattern as .github/workflows/export-seed.yml). Override with ANTHROPIC_API_KEY_INGEST_PLACEHOLDER
+# Use ANTHROPIC_API_KEY_INGEST_PLACEHOLDER when no real key is set for ingest-only runs.
 # or set ANTHROPIC_API_KEY in .env.
 set -e
 
