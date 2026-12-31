@@ -1,9 +1,8 @@
+# Scheduled export disabled 2025-12-30 — run manually via Actions → Export Seed Database.
 name: Export Seed Database
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 5 * * *' # Daily at 5am UTC (before hub docs workflow at 6am)
 
 jobs:
   export-seed:
